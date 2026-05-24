@@ -1,0 +1,176 @@
+* {
+    transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease;
+}
+
+body {
+    animation: fadeInBg 2.4s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fadeInBg {
+    to {
+        opacity: 1;
+    }
+}
+
+.custom-cursor, a {
+    cursor: url('cursor.png') 0 0, auto;
+}
+
+.custom-pointer {
+    cursor: url('pointer.png') 0 0, auto;
+}
+
+.custom-pencil {
+    cursor: url('custom-pencil.png') 0 0, auto;
+}
+
+.custom-view-cursor {
+    cursor: url('view-3.png') 0 0, auto;
+}
+
+.animate-bounce-high {
+    animation: bounceHigh 0.6s infinite;
+}
+
+@keyframes bounceHigh {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.float {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.float-object {
+    animation: float-object 3s ease-in-out infinite;
+}
+
+@keyframes float-object {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.glow {
+    animation: glowPulse 2s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+    0%, 100% {
+        box-shadow: 0 0 12px rgb(255, 100, 100);
+        transform: scale(1);
+        opacity: 0.6;
+    }
+
+    50% {
+        box-shadow: 0 0 25px rgb(229, 62, 62);
+        transform: scale(1.5);
+        opacity: 1.2;
+    }
+}
+
+.lamp-glow {
+    animation: lampGlowPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes lampGlowPulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.6;
+    }
+
+    50% {
+        transform: scale(1.5);
+        opacity: 1.2;
+    }
+}
+
+.orb {
+    animation: moveRight 15s linear infinite;
+}
+
+.orb.slow {
+    animation: moveRight 28s linear infinite;
+}
+
+@keyframes moveRight {
+    from {
+        transform: translateX(-150vw);
+    }
+    to {
+        transform: translateX(150vw);
+    }
+}
+
+.orb.reverse {
+    animation: moveLeft 20s linear infinite;
+}
+
+.orb.reverse.slow {
+    animation: moveLeft 24s linear infinite;
+}
+
+@keyframes moveLeft {
+    from {
+        transform: translateX(150vw);
+    }
+    to {
+        transform: translateX(-150vw);
+    }
+}
+
+.card {
+    transform-style: preserve-3d;
+    transition: transform 0.8s ease;
+    animation: spin 5s infinite linear;
+}
+
+@keyframes spin {
+    100% {
+        transform: rotateY(360deg);
+    }
+}
+
+.front, .back {
+    backface-visibility: hidden;
+}
+
+.back {
+    transform: rotateY(180deg);
+}
+
+.typewriter {
+    display: inline-block;
+    position: relative;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: typing 2s steps(12) forwards;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
