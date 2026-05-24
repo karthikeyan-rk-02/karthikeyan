@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="custom-cursor overflow-x-hidden">
+<html lang="en" class="custom-cursor">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -19,37 +19,54 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Sue+Ellen+Francisco&display=swap" rel="stylesheet">
 </head>
-<body class="bg-white dark:bg-black [background-image:radial-gradient(rgba(0,0,0,0.2)_2px,transparent_1px)] dark:[background-image:radial-gradient(rgba(255,255,255,0.2)_2px,transparent_1px)] [background-size:40px_40px] [background-position:center] m-8 selection:bg-red-600 selection:text-white">
+<body class="overflow-x-hidden bg-white dark:bg-black [background-image:radial-gradient(rgba(0,0,0,0.2)_2px,transparent_1px)] dark:[background-image:radial-gradient(rgba(255,255,255,0.2)_2px,transparent_1px)] [background-size:40px_40px] [background-position:center] m-0 selection:bg-red-600 selection:text-white">
 
-    <a href="index.html" class="flex justify-start items-center gap-2 text-gray-600 hover:text-black dark:text-gray-300 dark:hover:text-white">
-        <i class="fa-xs fa-solid fa-chevron-left"></i>
-        <p class="text-sm font-semibold">Home</p>
-    </a>
-    
-    <img src="./assets/red-orb.png" alt="Orb" class="orb absolute -top-[6%] z-50">
-    <img src="./assets/red-orb.png" alt="Orb" class="orb reverse absolute top-[6%] z-50">
-    <img src="./assets/red-orb.png" alt="Orb" class="orb slow absolute top-[10%]">
-    <img src="./assets/red-orb.png" alt="Orb" class="orb slow reverse w-16 absolute top-[25%]">
-    <img src="./assets/red-orb.png" alt="Orb" class="orb reverse w-36 absolute top-[40%]">
-    <img src="./assets/red-orb.png" alt="Orb" class="orb w-28 absolute top-[50%] z-50">
-    <img src="./assets/red-orb.png" alt="Orb" class="orb slow reverse w-20 absolute top-[55%] z-50">
-    <img src="./assets/red-orb.png" alt="Orb" class="orb w-24 absolute top-[65%]">
-    <img src="./assets/red-orb.png" alt="Orb" class="orb reverse absolute top-[80%]">
+    <div class="w-full max-w-full overflow-x-hidden relative min-h-screen">
 
-    <div class="min-h-screen flex flex-col justify-center items-center">
+        <a href="index.html" class="fixed m-8 flex justify-start items-center gap-2 text-gray-600 hover:text-black dark:text-gray-300 dark:hover:text-white">
+            <i class="fa-xs fa-solid fa-chevron-left"></i>
+            <p class="text-sm font-semibold">Home</p>
+        </a>
+        
+        <img src="./assets/red-orb.png" alt="Orb" class="orb absolute -top-[6%] z-50">
+        <img src="./assets/red-orb.png" alt="Orb" class="orb reverse absolute top-[6%] z-50">
+        <img src="./assets/red-orb.png" alt="Orb" class="orb slow absolute top-[10%]">
+        <img src="./assets/red-orb.png" alt="Orb" class="orb slow reverse w-16 absolute top-[25%]">
+        <img src="./assets/red-orb.png" alt="Orb" class="orb reverse w-36 absolute top-[40%]">
+        <img src="./assets/red-orb.png" alt="Orb" class="orb w-28 absolute top-[50%] z-50">
+        <img src="./assets/red-orb.png" alt="Orb" class="orb slow reverse w-20 absolute top-[55%] z-50">
+        <img src="./assets/red-orb.png" alt="Orb" class="orb w-24 absolute top-[65%]">
+        <img src="./assets/red-orb.png" alt="Orb" class="orb reverse absolute top-[80%]">
 
-        <div class="perspective-[1000px] flex flex-col justify-center items-center">
-            <div class="card w-80 h-auto absolute top-0">
-                <div class="front absolute top-0 w-full h-full">
-                    <img src="./assets/id-card-front.png" alt="ID Card Front" class="">
-                </div>
-                <div class="back absolute top-0 w-full h-full">
-                    <img src="./assets/id-card-back.png" alt="ID Card Back" class="">
+        <div class="flex flex-col justify-center items-center">
+
+            <div class="perspective-[1000px] flex flex-col justify-center items-center">
+                <div class="card w-80 h-auto absolute top-0">
+                    <div class="front absolute top-0 w-full h-full">
+                        <img src="./assets/id-card-front.png" alt="ID Card Front" class="">
+                    </div>
+                    <div class="back absolute top-0 w-full h-full">
+                        <img src="./assets/id-card-back.png" alt="ID Card Back" class="">
+                    </div>
                 </div>
             </div>
+
+            <p class="absolute bottom-0 text-2xl font-brand text-black dark:text-white text-center py-8 animate-bounce">Hey! I'm Karthikeyan</p>
         </div>
 
-        <p class="absolute bottom-0 text-2xl font-brand text-black dark:text-white text-center py-8 animate-bounce">Hey! I'm Karthikeyan</p>
+    </div>
+
+    <div class="flex flex-col gap-2 justify-center items-center">
+        <h1 class="text-black dark:text-white text-3xl font-brand text-center capitalize">A designer turned developer</h1>
+        <h3 class="text-black dark:text-white text-xl text-center font-normal font-elmsSans capitalize">Addicted to build websites that people <span class="block font-bold">actually enjoy using effortlessly!</span></h3>
+        <div class="flex items-center justify-between gap-4 py-6">
+            <img src="./assets/tailwind-icon.png" alt="Tailwind-Icon" class="w-16 h-16 rounded-lg">
+            <img src="./assets/javascript-icon.png" alt="JavaScript-Icon" class="w-16 h-16 rounded-lg">
+            <img src="./assets/python-icon.svg" alt="Python-Icon" class="w-16 h-16 rounded-lg">
+            <img src="./assets/figma-icon.png" alt="Figma-Icon" class="w-16 h-16 rounded-lg">
+            <img src="./assets/notion-icon.png" alt="Notion-Icon" class="w-16 h-16 rounded-lg">
+            <img src="./assets/c++-icon.png" alt="C++-Icon" class="w-16 rounded-lg">
+        </div>
     </div>
 </body>
 <script src="./assets/script.js"></script>
