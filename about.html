@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" class="custom-cursor scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karthikeyan</title>
+    <!-- Script -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="./assets/style.css">
+    <link rel="shortcut icon" href="./assets/icon.png" type="image/x-icon">
+    <!-- Font Awesome Icon -->
+    <script src="https://kit.fontawesome.com/10b5d04c88.js" crossorigin="anonymous"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Sue+Ellen+Francisco&display=swap" rel="stylesheet">
+</head>
+<body class="bg-white dark:bg-black [background-image:radial-gradient(rgba(0,0,0,0.2)_2px,transparent_1px)] dark:[background-image:radial-gradient(rgba(255,255,255,0.2)_2px,transparent_1px)] [background-size:40px_40px] [background-position:center] selection:bg-red-600 selection:text-white">
+
+    <div id="progressBar" class="fixed bottom-0 left-0 h-2 w-0 z-[60] bg-gradient-to-r from-red-400 via-red-500 to-red-600 transition-all duration-150"></div>
+
+    <section>
+
+        <div class="w-full max-w-full overflow-x-hidden relative min-h-screen">
+
+            <a href="index.html" class="fixed m-8 flex justify-start items-center gap-2 text-gray-600 hover:text-black dark:text-gray-300 dark:hover:text-white">
+                <i class="fa-xs fa-solid fa-chevron-left"></i>
+                <p class="text-sm font-semibold">Home</p>
+            </a>
+            
+            <img src="./assets/red-orb.png" alt="Orb" class="orb absolute -top-[6%] z-50">
+            <img src="./assets/red-orb.png" alt="Orb" class="orb reverse absolute top-[6%] z-50">
+            <img src="./assets/red-orb.png" alt="Orb" class="orb slow absolute top-[10%]">
+            <img src="./assets/red-orb.png" alt="Orb" class="orb slow reverse w-16 absolute top-[25%]">
+            <img src="./assets/red-orb.png" alt="Orb" class="orb reverse w-36 absolute top-[40%]">
+            <img src="./assets/red-orb.png" alt="Orb" class="orb w-28 absolute top-[50%] z-50">
+            <img src="./assets/red-orb.png" alt="Orb" class="orb slow reverse w-20 absolute top-[55%] z-50">
+            <img src="./assets/red-orb.png" alt="Orb" class="orb w-24 absolute top-[65%]">
+            <img src="./assets/red-orb.png" alt="Orb" class="orb reverse absolute top-[80%]">
+
+            <div class="flex flex-col justify-center items-center">
+
+                <div class="perspective-[1000px] flex flex-col justify-center items-center">
+                    <div class="card w-80 h-auto">
+                        <div class="front absolute top-0 w-full h-full">
+                            <img src="./assets/id-card-front.png" alt="ID Card Front">
+                        </div>
+                        <div class="back absolute top-0 w-full h-full">
+                            <img src="./assets/id-card-back.png" alt="ID Card Back">
+                        </div>
+                    </div>
+                </div>
+
+                <p class="absolute bottom-10 text-2xl font-brand text-black dark:text-white text-center animate-bounce">Hey! I'm Karthikeyan</p>
+                
+            </div>
+            
+        </div>
+
+        <div class="px-8 md:px-12 py-8 flex md:block flex-col justify-center items-center gap-6">
+            <div class="float-right flex justify-center items-center md:ml-6 md:mb-6">
+                <img src="./assets/karthikeyan.jpg" alt="My Photo" class="w-56 rounded-xl border-2 border-black dark:border-white grayscale hover:grayscale-0 transition duration-500 z-50">
+                <div class="bg-red-600 blur-xl absolute w-60 h-60 rounded-xl z-0"></div>
+            </div>
+            <div>
+                <p class="text-black dark:text-white text-lg font-elmsSans">I'm <span class="font-bold">Karthikeyan</span>, a curious and driven learner who enjoys exploring anything that catches my attention. I like understanding how things work, breaking them down, and improving them step by step.
+                My journey into web development started with simple curiosity, but it quickly turned into something I genuinely enjoy. I love creating clean, modern user interfaces and experimenting with new ideas to make things look and feel better.</p><br>
+                
+                <p class="text-black dark:text-white text-lg font-elmsSans">I'm someone who doesn't stick to just one area — I explore, learn, and adapt constantly. Whether it's design, development, or something completely new, I'm always open to learn.
+                Outside of coding, I enjoy discovering new interests, and pushing myself to grow every day.</p><br>
+
+                <p class="text-white text-lg text-center font-elmsSans capitalize bg-red-600 rounded-lg p-2 shadow-xl shadow-red-800"><span class="font-bold">My goal is simple:</span> Keep learning, keep building, and become better than I was yesterday.</p>
+            </div>
+        </div>  
+        
+        <div class="flex flex-col gap-2 justify-center items-center">
+            <h1 class="text-black dark:text-white text-xl md:text-3xl font-brand text-center capitalize">A designer turned developer</h1>
+            <h3 class="text-black dark:text-white text-lg md:text-xl text-center font-normal font-elmsSans capitalize">Addicted to build websites that people <span class="block font-bold">actually enjoy using effortlessly!</span></h3>
+            <div class="grid grid-cols-4 md:grid-cols-5 lg:flex items-center justify-between gap-4 py-6">
+                <img src="./assets/tailwind-icon.png" alt="Tailwind-Icon" class="w-16 rounded-lg">
+                <img src="./assets/javascript-icon.png" alt="JavaScript-Icon" class="w-16 rounded-lg">
+                <img src="./assets/python-icon.svg" alt="Python-Icon" class="w-16 rounded-lg">
+                <img src="./assets/figma-icon.png" alt="Figma-Icon" class="w-16 rounded-lg">
+                <img src="./assets/notion-icon.png" alt="Notion-Icon" class="w-16 rounded-lg">
+                <img src="./assets/c++-icon.png" alt="C++-Icon" class="w-16 rounded-lg">
+            </div>
+        </div>
+
+        <div class="px-4 py-8 flex flex-col justify-center items-center gap-8">
+            <h3 class="text-black dark:text-white text-xl md:text-3xl font-brand">Services</h3>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                <div class="flex flex-col lg:flex-row justify-start items-center gap-4 text-center lg:text-left">
+                    <img src="./assets/front-end.jpg" alt="Frontend-Development" class="w-64 rounded-lg border-2 border-black dark:border-white">
+                    <div class="flex flex-col items-center lg:items-start">
+                        <h3 class="text-black dark:text-white text-xl md:text-2xl font-brand">Front-End Development</h3>
+                        <p class="text-black dark:text-white text-md md:text-lg font-semibold">From Vanilla js, to Frameworks like React and Next js, I'm capable of developing amazing sites quick and well!</p>
+                    </div>
+                </div>
+                <div class="flex flex-col lg:flex-row justify-start items-center gap-4 text-center lg:text-left">
+                    <img src="./assets/ui-ux.jpg" alt="UI-UX-Design" class="w-64 rounded-lg border-2 border-black dark:border-white">
+                    <div class="flex flex-col items-center lg:items-start">
+                        <h3 class="text-black dark:text-white text-xl md:text-2xl font-brand">UI/UX Designer</h3>
+                        <p class="text-black dark:text-white text-md md:text-lg font-semibold">I love designing user interfaces and plan designs based on how I want users to experience the platform.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex justify-between items-center py-4 px-6 bg-black dark:bg-white text-white dark:text-black text-center">
+            <img src="./assets/website-icon-dark.png" alt="Website-Icon" class="w-10 hidden md:block md:dark:hidden">
+            <img src="./assets/website-icon.png" alt="Website-Icon" class="w-10 hidden md:hidden md:dark:block">
+            <p class="font-semibold font-elmsSans text-lg md:text-xl capitalize">A designer capable of turning ideas into real world websites</p>
+            <img src="./assets/website-icon-dark.png" alt="Website-Icon" class="w-10 hidden md:block md:dark:hidden">
+            <img src="./assets/website-icon.png" alt="Website-Icon" class="w-10 hidden md:hidden md:dark:block">
+        </div>
+
+        <section class="px-8 py-12">
+
+            <h2 class="text-3xl font-brand text-black dark:text-white text-center capitalize">Here's how I grew</h2><br>
+
+            <div class="relative font-elmsSans max-w-4xl mx-auto md:block flex flex-col items-center justify-center text-center">
+
+                <!-- CENTER LINE -->
+                <div class="hidden md:block absolute left-1/2 top-0 w-0.5 h-full bg-black dark:bg-white transform -translate-x-1/2"></div>
+
+                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-2 h-2 bg-red-600 rounded-full"></div>
+
+                <div class="pb-12 flex justify-start w-full">
+                    <div class="md:w-1/2 md:pr-8 text-left md:text-right">
+                        <div class="bg-red-600/20 dark:bg-red-800/30 p-5 rounded-xl shadow-lg border-2 border-red-400 hover:border-red-600">
+                            <h3 class="font-bold text-red-600">Started HTML</h3>
+                            <span class="text-sm text-gray-600 dark:text-gray-400">2023</span>
+                            <p class="mt-2 text-gray-600 dark:text-gray-300">I successfully learnt the basics of website structure and built simple pages.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-2 h-2 bg-red-600 rounded-full"></div>
+
+                <div class="pb-12 flex justify-end w-full">
+                    <div class="md:w-1/2 md:pl-8 text-left">
+                        <div class="bg-red-600/20 dark:bg-red-800/30 p-5 rounded-xl shadow-lg border-2 border-red-400 hover:border-red-600">
+                            <h3 class="font-bold text-red-600">Learned CSS</h3>
+                            <span class="text-sm text-gray-600 dark:text-gray-400">2024</span>
+                            <p class="mt-2 text-gray-600 dark:text-gray-300">I acquired foundational skills in CSS, enabling me to build and style responsive web interfaces.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-2 h-2 bg-red-600 rounded-full"></div>
+
+                <div class="pb-12 flex justify-start w-full">
+                    <div class="md:w-1/2 md:pr-8 text-left md:text-right">
+                        <div class="bg-red-600/20 dark:bg-red-800/30 p-5 rounded-xl shadow-lg border-2 border-red-400 hover:border-red-600">
+                            <h3 class="font-bold text-red-600">Mastered Tailwind</h3>
+                            <span class="text-sm text-gray-600 dark:text-gray-400">2026</span>
+                            <p class="mt-2 text-gray-600 dark:text-gray-300">I've mastered Tailwind CSS and use it to style my web projects.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-2 h-2 bg-red-600 rounded-full"></div>
+
+                <div class="pb-12 flex justify-end w-full">
+                    <div class="md:w-1/2 md:pl-8 text-left">
+                        <div class="bg-red-600/20 dark:bg-red-800/30 p-5 rounded-xl shadow-lg border-2 border-red-400 hover:border-red-600">
+                            <h3 class="font-bold text-red-600">JavaScript</h3>
+                            <span class="text-sm text-gray-600 dark:text-gray-400">Present</span>
+                            <p class="mt-2 text-gray-600 dark:text-gray-300">I am in the process of acquiring knowledge in JavaScript.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-2 h-2 bg-red-600 rounded-full"></div>
+            </div>
+            
+        </section>
+
+        <footer class="flex justify-between items-center py-4 px-4 md:px-6 bg-black dark:bg-white text-white dark:text-black text-center">
+            <img src="./assets/website-icon-dark.png" alt="Website-Icon" class="w-8 md:w-10 block dark:hidden">
+            <img src="./assets/website-icon.png" alt="Website-Icon" class="w-8 md:w-10 hidden dark:block">
+            <p class="font-semibold font-elmsSans text-lg md:text-xl capitalize">Built with simplicity in mind.</p>
+            <img src="./assets/website-icon-dark.png" alt="Website-Icon" class="w-8 md:w-10 block dark:hidden">
+            <img src="./assets/website-icon.png" alt="Website-Icon" class="w-8 md:w-10 hidden dark:block">
+        </footer>
+
+    </section>
+
+</body>
+<script src="./assets/script.js"></script>
+</html>

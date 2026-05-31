@@ -105,6 +105,7 @@ body {
 
 .orb {
     animation: moveRight 15s linear infinite;
+    pointer-events: none;
 }
 
 .orb.slow {

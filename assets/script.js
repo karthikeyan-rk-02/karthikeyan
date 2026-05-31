@@ -1,3 +1,35 @@
+// Navbar Visibility
+
+const navbar = document.querySelector('#navbar');
+const slab = document.querySelector('#slab');
+
+window.addEventListener('scroll', () => {
+  const slabPosition = slab.getBoundingClientRect();
+
+  if(slabPosition.bottom <= 0) {
+    // Slab is completely above screen - SHOW NAVBAR
+    navbar.classList.remove('opacity-0', '-translate-y-10');
+    navbar.classList.add('opacity-100', 'translate-y-0');
+  } else {
+    // Slab is visible - SHOW NAVBAR
+    navbar.classList.add('opacity-0', '-translate-y-10');
+    navbar.classList.remove('opacity-100', 'translate-y-0');
+  }
+});
+
+// Progress bar
+
+const progressBar = document.querySelector('#progressBar');
+
+window.addEventListener("scroll", () => {
+    const scrollTop = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+
+    const scrollPercent = (scrollTop / docHeight) * 100;
+
+    progressBar.style.width = scrollPercent + "%";
+});
+
 // Enabling Theme
 
 function toggleTheme() {
@@ -109,4 +141,25 @@ function toggleMusic() {
     radioBeats.classList.replace('opacity-100', 'opacity-0');
   }
 
+}
+
+const music = document.querySelector('#music');
+const musicIcon = document.querySelector('#musicIcon');
+
+let isPlaying = false;
+
+function playMusic() {
+  if(!isPlaying) {
+    music.play();
+    isPlaying = true;
+  } else {
+    music.pause();
+    isPlaying = false;
+  }
+}
+
+// Each time the page refreshes
+
+if('scrollRestoration' in history) {
+  history.scrollRestoration = 'manual';
 }

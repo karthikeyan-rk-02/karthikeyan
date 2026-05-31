@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="custom-cursor">
+<html lang="en" class="custom-cursor scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -19,274 +19,355 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Sue+Ellen+Francisco&display=swap" rel="stylesheet">
 </head>
-<body class="bg-white dark:bg-black [background-image:radial-gradient(rgba(0,0,0,0.2)_2px,transparent_1px)] dark:[background-image:radial-gradient(rgba(255,255,255,0.2)_2px,transparent_1px)] [background-size:40px_40px] [background-position:center] py-20 selection:bg-red-600 selection:text-white">
+<body class="bg-white dark:bg-black [background-image:radial-gradient(rgba(0,0,0,0.2)_2px,transparent_1px)] dark:[background-image:radial-gradient(rgba(255,255,255,0.2)_2px,transparent_1px)] [background-size:40px_40px] [background-position:center] selection:bg-red-600 selection:text-white">
 
-    <div class="hidden fixed inset-0 z-[100] justify-center items-center animate-shutter pointer-events-none">
-        <img src="./assets/landscape.png" alt="Welcome" class="w-full h-full object-cover">
-    </div>
-    
-    <section class="px-6 sm:px-10 md:px-16 lg:px-28 py-12 md:py-20">
+    <section id="home">
 
-        <main class="grid grid-cols-1 md:grid-cols-2 pb-32 md:pb-56">
-
-            <div class="order-2 md:order-1 text-black dark:text-white flex flex-col justify-start items-start space-y-2 select-none">
-                <p class="font-elmsSans font-semibold text-xl">Hi, I'm</p>
-                <h3 class="typewriter text-3xl md:text-4xl dark:drop-shadow-[0_0_8px_rgba(255,255,255,0.8)] hover:drop-shadow-none dark:hover:drop-shadow-none hover:text-red-600 font-brand ">Karthikeyan</h3>
-                <span class="text-xs uppercase font-bold text-gray-500">Name</span><br>
-                <p class="font-elmsSans font-semibold text-lg lg:text-xl flex-wrap rounded-lg outline-dashed outline-2 outline-black dark:outline-white outline-offset-[12px] px-2 pb-2">A designer capable of developing <span class="block text-red-600 underline underline-offset-8 decoration-dotted">lovable tech experiences</span></p>
+        <div id="progressBar" class="fixed bottom-0 left-0 h-2 w-0 z-[60] bg-gradient-to-r from-red-400 via-red-500 to-red-600 transition-all duration-150"></div>
+        
+        <nav class="fixed z-[9999] w-full opacity-0 -translate-y-10 transition-all duration-500 flex justify-between items-center backdrop-blur-xl bg-white dark:bg-black border-b-4 border-black dark:border-white py-3 px-2 md:px-8" id="navbar">
+            <div class="flex items-center gap-2">
+                <img src="./assets/icon.png" alt="Me" class="w-8 md:w-10 h-8 md:h-10 rounded-lg">
+                <h3 class="text-lg md:text-2xl font-brand text-black dark:text-white">Karthikeyan</h3>
             </div>
-
-            <div class="order-1 md:order-2 relative w-full h-[400px] md:h-full select-none">
-
-                <div class="absolute -top-32 md:-top-36 right-16 md:-right-10 z-10 transform">
-                    <div class="custom-pencil relative w-72 h-auto">
-                        <img src="./assets/sticky-notes-3.png" alt="Canvas" class="w-full drop-shadow-xl">
-                        <canvas id="drawCanvas" class="absolute top-[23%] right-[19%] w-[60%] h-[60%] bg-transparent"></canvas>
-                    </div>
-                    <div class="absolute top-24 -right-16 z-30">
-                        <p class="text-2xl font-normal font-sue text-black dark:text-white text-center rotate-12 lowercase">Do your little <br> doodle <span class="underline text-red-600">hear!</span></p>
-                        <img src="./assets/arrow-light.png" alt="Arrow" class="w-16 rotate-45 absolute right-10 top-12 block dark:hidden">
-                        <img src="./assets/arrow-dark.png" alt="Arrow" class="w-16 rotate-45 absolute right-10 top-12 hidden dark:block">
-                    </div>
+            <img src="./assets/noctra.png" alt="Noctra" class="w-12 hidden md:block">
+            <div class="flex items-center gap-1 md:gap-4">
+                <div class="custom-pointer hidden md:flex items-center justify-center" onclick="toggleTheme()">
+                    <img src="./assets/lamp-light.png" alt="Lamp" class="w-12 md:w-12 block dark:hidden transition-all duration-500 ease-in-out z-50">
+                    <img src="./assets/lamp-red.png" alt="Lamp" class="w-12 md:w-12 hidden dark:block transition-all duration-500 ease-in-out z-50">
+                    
+                    <div class="lamp-glow bg-yellow-400 dark:bg-red-600 blur-lg absolute w-12 md:w-12 h-12 md:h-12 rounded-full z-0"></div>
                 </div>
-
-                <div class="float absolute top-16 md:-top-20 right-4 md:right-44 z-20 rotate-3 hover:scale-105 transition-transform">
-                    <img src="./assets/sticky-notes-1.png" alt="Sticky notes" width="140" class="drop-shadow-xl">
-                    <p class="absolute top-10 left-8 text-3xl font-normal font-sue text-center leading-tight -rotate-3">Welcome <span class="block">Visitors</span></p>
-                </div>
-
-                <div class="float absolute top-32 md:top-16 right-28 md:right-16 z-20 hover:scale-105 transition-transform">
-                    <img src="./assets/sticky-notes-2.png" alt="Sticky notes" width="200" class="drop-shadow-xl">
-                    <p class="absolute bottom-8 left-6 text-xs font-semibold font-elmsSans leading-relaxed">Studying ECE @ <br> Sri Sairam Engineering <br> College</p>
-                </div>
-
-            </div>
-
-        </main>
-
-        <div class="flex justify-center items-end relative">
-
-            <div class="flex items-end justify-center">
-
-                <div class="absolute bottom-2 left-0 px-4 md:px-8 lg:px-20">
-                    <img src="./assets/icon.png" alt="Me" class="w-12 md:w-16 h-12 md:h-16 rounded-lg">
-                </div>
-
-                <div class="absolute bottom-2 left-[72px] md:left-28 lg:left-40 z-10 flex justify-center items-center group">
-                    <img src="./assets/gif/noctra-gif.gif" alt="Noctra" class="w-12 md:w-16 hover:-translate-y-1 hover:scale-110 transition-all duration-700 ease-in-out">
-                    <div class="absolute bottom-full mb-2 hidden group-hover:block w-max bg-gray-200 dark:bg-black text-black dark:text-white font-semibold font-elmsSans text-sm px-3 py-2 rounded-lg border-2 border-black dark:border-white shadow-md">
-                        <span>Noctra</span>
-                    </div>
-                </div>
-
-                <div class="absolute bottom-0 left-36 md:left-48 lg:left-60 z-10 flex justify-center items-center group">
-                    <a href="aboutme.html" class="custom-pointer">
-                        <img src="./assets/profile-photo.png" alt="About Me" class="w-20 md:w-28 lg:w-36 hover:scale-110 hover:rotate-3 transotion-all duration-500 ease-in-out">
+                <div class="custom-pointer hover:-rotate-6">
+                    <a href="about.html" class="custom-pointer">
+                        <img src="./assets/profile-photo.png" alt="About Me" class="w-12 md:w-16 hover:scale-110 hover:rotate-3 transotion-all duration-500 ease-in-out">       
                     </a>
-                    <div class="absolute bottom-full mb-2 hidden group-hover:block w-max bg-gray-200 dark:bg-black text-black dark:text-white font-semibold font-elmsSans text-sm px-3 py-2 rounded-lg border-2 border-black dark:border-white shadow-md">
-                        <span>About Me</span>
-                    </div>
                 </div>
-
-                <div class="absolute -bottom-8 left-[352px] z-10 hidden lg:flex justify-center items-center group">
-                    <img src="./assets/coffee-light.png" alt="Coffee Cup" class="block dark:hidden w-36 hover:-rotate-12 hover:-translate-y-8 transition-all duration-500 ease-in-out">
-                    <img src="./assets/coffee-dark.png" alt="Coffee Cup" class="hidden dark:block w-36 hover:-rotate-12 hover:-translate-y-8 transition-all duration-500 ease-in-out">
-                    <div class="absolute bottom-full mb-2 hidden group-hover:block w-max bg-gray-200 dark:bg-black text-black dark:text-white font-semibold font-elmsSans text-sm px-3 py-2 rounded-lg border-2 border-black dark:border-white shadow-md">
-                        <span>Take a Sip</span>
-                    </div>
+                <div onclick="playMusic()" class="custom-pointer">
+                    <i id="musicIcon" class="text-xl md:text-3xl fa-solid fa-music text-black dark:text-white group-hover:hidden transition"></i>
+                    <audio id="music" src="./assets/jersey-bgm.mp3" loop></audio>
                 </div>
-
-                <div class="absolute bottom-0 left-[460px] z-10 hidden lg:flex justify-center items-center group">
-                    <img src="./assets/3d-rubiks-cube.png" alt="Coffee Cup" class="w-32 hover:-rotate-45 hover:-translate-y-8 transition-all duration-500 ease-in-out">
-                    <div class="absolute bottom-full mb-2 hidden group-hover:block w-max bg-gray-200 dark:bg-black text-black dark:text-white font-semibold font-elmsSans text-sm px-3 py-2 rounded-lg border-2 border-black dark:border-white shadow-md">
-                        <span>Ready to Solve?</span>
-                    </div>
-                </div>
-
-                <div class="absolute right-2 hidden md:block">
-                    <div class="absolute bottom-10 md:bottom-[62px] right-10 md:right-[260px] lg:right-[370px] flex items-center justify-center text-black dark:text-white hover:text-red-600 dark:hover:text-red-600 hover:-rotate-6 hover:scale-110 border-2 border-black dark:border-white p-2 w-12 h-12">
+                <div class="px-2 py-1 md:py-3 rounded-lg flex items-center gap-2 bg-gray-400 dark:bg-gray-800">
+                    <div class="text-black dark:text-white transition-colors duration-300 hover:text-red-600 dark:hover:text-red-600 hover:-rotate-6 hover:scale-110">
                         <a href="mailto:rkkarthikeyan2312@gmail.com">
-                            <i class="fa-regular fa-envelope fa-2x"></i>
+                            <i class="fa-regular fa-envelope fa-lg md:fa-xl"></i>
                         </a>
                     </div>
-
-                    <div class="absolute bottom-2 md:right-[230px] lg:right-[340px] flex items-center justify-center text-black dark:text-white hover:text-red-600 dark:hover:text-red-600 hover:rotate-6 hover:scale-110 border-2 border-black dark:border-white p-2 w-12 h-12">
+                    <div class="text-black dark:text-white transition-colors duration-300 hover:text-red-600 dark:hover:text-red-600 hover:-rotate-6 hover:scale-110">
                         <a href="https://github.com/karthikeyan-rk-02" target="_blank">
-                            <i class="fa-brands fa-github fa-2x"></i>
+                            <i class="fa-brands fa-github fa-lg md:fa-xl"></i>
                         </a>
                     </div>
-
-                    <div class="absolute bottom-2 md:right-[285px] lg:right-[395px] flex items-center justify-center text-black dark:text-white hover:text-red-600 dark:hover:text-red-600 hover:-rotate-6 hover:scale-110 border-2 border-black dark:border-white p-2 w-12 h-12">
+                    <div class="text-black dark:text-white transition-colors duration-300 hover:text-red-600 dark:hover:text-red-600 hover:-rotate-6 hover:scale-110">
                         <a href="https://www.linkedin.com/in/karthikeyanrk02/" target="_blank">
-                            <i class="fa-brands fa-linkedin-in fa-2x"></i>
+                            <i class="fa-brands fa-linkedin-in fa-lg md:fa-xl"></i>
                         </a>
                     </div>
                 </div>
-
-                <div class="custom-pointer absolute -bottom-3 md:right-28 lg:right-48 hiddden md:flex justify-center items-center group z-50" onclick="toggleMusic()">
-                    <div id="radioBeats" class="absolute top-2 flex space-x-1 opacity-0 transition-opacity duration-500 pointer-events-none">
-                        <div class="w-3 h-3 rounded-full bg-black dark:bg-white animate-bounce-high"></div>
-                        <div class="w-3 h-3 rounded-full bg-black dark:bg-white animate-bounce-high [animation-delay:0.1s]"></div>
-                        <div class="w-3 h-3 rounded-full bg-black dark:bg-white animate-bounce-high [animation-delay:0.2s]"></div>
-                    </div>
-                    
-                    <div id="radio" class="relative z-20 group-hover:scale-110 transition-all duration-500 ease-in-out">
-                        <img src="./assets/radio-light.png" alt="Radio Lightmode" class="w-32 lg:w-36 block dark:hidden">
-                        <img src="./assets/radio-dark.png" alt="Radio Lightmode" class="w-32 lg:w-36 hidden dark:block">
-                    </div>
-
-                    <div id="radioWaves" class="absolute inset-0 flex items-center justify-center -z-10 opacity-0 scale-125 blur-[1px] transition-opacity duration-500 animate-ping pointer-events-none">
-                        <div class="glow absolute w-16 h-16 border-[3px] border-red-600 rounded-full"></div>
-                        <div class="glow absolute w-[88px] h-[88px] border-[3px] border-red-600 rounded-full"></div>
-                    </div>
-
-                    <div class="absolute bottom-full mb-0 hidden group-hover:block w-max bg-gray-200 dark:bg-black text-black dark:text-white font-semibold font-elmsSans text-sm px-3 py-2 rounded-lg border-2 border-black dark:border-white shadow-md">
-                        <span id="tooltipText">Play Music</span>
-                    </div>
-
-                    <audio id="radioMusic" src="./assets/jersey-bgm.mp3" loop></audio>
-                </div>
-
-                <div class="absolute bottom-2 right-0 px-4 md:px-8 lg:px-20 custom-pointer flex items-center justify-center" onclick="toggleTheme()">
-                    <img src="./assets/lamp-light.png" alt="Lamp" class="w-16 md:w-20 block dark:hidden transition-all duration-500 ease-in-out z-50">
-                    <img src="./assets/lamp-red.png" alt="Lamp" class="w-16 md:w-20 hidden dark:block transition-all duration-500 ease-in-out z-50">
-                    
-                    <div class="lamp-glow bg-yellow-400 dark:bg-red-600 blur-lg absolute w-16 md:w-20 h-16 md:h-20 rounded-full z-0"></div>
-                </div>
             </div>
+        </nav>
+        
+        <section class="px-6 sm:px-10 md:px-16 lg:px-28 py-12 md:py-20">
 
-            <div class="w-full z-50 bg-gray-200 dark:bg-gray-600 backdrop-blur-lg border-2 border-black dark:border-white rounded-full p-[6px] shadow-xl custom-pointer">
+            <main class="grid grid-cols-1 md:grid-cols-2 pt-20 pb-32 md:pb-56">
+
+                <div class="order-2 md:order-1 text-black dark:text-white flex flex-col justify-start items-start space-y-2 select-none">
+                    <p class="font-elmsSans font-semibold text-xl">Hi, I'm</p>
+                    <h3 class="typewriter text-3xl md:text-4xl dark:drop-shadow-[0_0_8px_rgba(255,255,255,0.8)] hover:drop-shadow-none dark:hover:drop-shadow-none hover:text-red-600 font-brand ">Karthikeyan</h3>
+                    <span class="text-md uppercase font-bold text-gray-500">Frontend Developer | Building clean, real world websites</span>
+                    <div class="flex items-center gap-2">
+                        <button class="py-2 px-3 rounded-lg bg-red-600 text-white font-bold font-elmsSans"><a href="#projects" class="no-url-link">Explore Projects</a></button>
+                        <button class="py-2 px-3 rounded-lg bg-red-600 text-white font-bold font-elmsSans"><a href="#contactme" class="no-url-link">Get in Touch</a></button>
+                    </div><br>
+                    <p class="font-elmsSans font-semibold text-lg lg:text-xl flex-wrap rounded-lg outline-dashed outline-2 outline-black dark:outline-white outline-offset-[12px] px-2 pb-2">A designer capable of developing <span class="block text-red-600 underline underline-offset-8 decoration-dotted">lovable tech experiences</span></p>
+                </div>
+
+                <div class="order-1 md:order-2 relative w-full h-[400px] md:h-full select-none">
+
+                    <div class="absolute -top-32 md:-top-36 right-16 md:-right-10 z-10 transform">
+                        <div class="relative w-72 h-auto">
+                            <img src="./assets/sticky-notes-3.png" alt="Canvas" class="w-full drop-shadow-xl">
+                            <canvas id="drawCanvas" class="custom-pencil absolute top-[23%] right-[19%] w-[60%] h-[60%] bg-transparent"></canvas>
+                        </div>
+                        <div class="absolute top-24 -right-16 z-30">
+                            <p class="text-2xl font-normal font-sue text-black dark:text-white text-center rotate-12 lowercase">Do your little <br> doodle <span class="underline text-red-600">hear!</span></p>
+                            <img src="./assets/arrow-light.png" alt="Arrow" class="w-16 rotate-45 absolute right-10 top-12 block dark:hidden">
+                            <img src="./assets/arrow-dark.png" alt="Arrow" class="w-16 rotate-45 absolute right-10 top-12 hidden dark:block">
+                        </div>
+                    </div>
+
+                    <div class="float absolute top-16 md:-top-20 right-4 md:right-44 z-20 rotate-3 hover:scale-105 transition-transform">
+                        <img src="./assets/sticky-notes-1.png" alt="Sticky notes" width="140" class="drop-shadow-xl">
+                        <p class="absolute top-10 left-8 text-3xl font-normal font-sue text-center leading-tight -rotate-3">Welcome <span class="block">Visitors</span></p>
+                    </div>
+
+                    <div class="float absolute top-32 md:top-16 right-28 md:right-16 z-20 hover:scale-105 transition-transform">
+                        <img src="./assets/sticky-notes-2.png" alt="Sticky notes" width="200" class="drop-shadow-xl">
+                        <p class="absolute bottom-8 left-6 text-xs font-semibold font-elmsSans leading-relaxed">Studying [Department] <br> @ [College Name Here]</p>
+                    </div>
+
+                </div>
+
+            </main>
+
+            <div class="flex justify-center items-end relative" id="slab">
+
+                <div class="flex items-end justify-center">
+
+                    <div class="absolute bottom-2 left-0 px-4 md:px-8 lg:px-20">
+                        <img src="./assets/icon.png" alt="Me" class="w-12 md:w-16 h-12 md:h-16 rounded-lg">
+                    </div>
+
+                    <div class="absolute bottom-2 left-[72px] md:left-28 lg:left-40 z-10 flex justify-center items-center group">
+                        <img src="./assets/noctra.png" alt="Noctra" class="w-12 md:w-16 hover:-translate-y-1 hover:scale-110 transition-all duration-700 ease-in-out">
+                        <div class="absolute bottom-full mb-2 hidden group-hover:block w-max bg-gray-200 dark:bg-black text-black dark:text-white font-semibold font-elmsSans text-sm px-3 py-2 rounded-lg border-2 border-black dark:border-white shadow-md">
+                            <span>Noctra</span>
+                        </div>
+                    </div>
+
+                    <div class="absolute bottom-0 left-36 md:left-48 lg:left-60 z-10 flex justify-center items-center group">
+                        <a href="about.html" class="custom-pointer">
+                            <img src="./assets/profile-photo.png" alt="About Me" class="w-20 md:w-28 lg:w-36 hover:scale-110 hover:rotate-3 transotion-all duration-500 ease-in-out">       
+                        </a>
+                        <div class="absolute bottom-full mb-2 block w-max bg-gray-200 dark:bg-black text-black dark:text-white font-semibold font-elmsSans text-xs md:text-sm px-3 py-[6px] md:py-2 rounded-lg border-2 border-black dark:border-white shadow-md">
+                            <span>About Me</span>
+                        </div>
+                    </div>
+
+                    <div class="absolute -bottom-8 left-[352px] z-10 hidden lg:flex justify-center items-center group">
+                        <img src="./assets/coffee-light.png" alt="Coffee Cup" class="block dark:hidden w-36 hover:-rotate-12 hover:-translate-y-8 transition-all duration-500 ease-in-out">
+                        <img src="./assets/coffee-dark.png" alt="Coffee Cup" class="hidden dark:block w-36 hover:-rotate-12 hover:-translate-y-8 transition-all duration-500 ease-in-out">
+                        <div class="absolute bottom-full mb-2 hidden group-hover:block w-max bg-gray-200 dark:bg-black text-black dark:text-white font-semibold font-elmsSans text-sm px-3 py-2 rounded-lg border-2 border-black dark:border-white shadow-md">
+                            <span>Take a Sip</span>
+                        </div>
+                    </div>
+
+                    <div class="absolute bottom-0 left-[460px] z-10 hidden lg:flex justify-center items-center group">
+                        <img src="./assets/3d-rubiks-cube.png" alt="Coffee Cup" class="w-32 hover:-rotate-45 hover:-translate-y-8 transition-all duration-500 ease-in-out">
+                        <div class="absolute bottom-full mb-2 hidden group-hover:block w-max bg-gray-200 dark:bg-black text-black dark:text-white font-semibold font-elmsSans text-sm px-3 py-2 rounded-lg border-2 border-black dark:border-white shadow-md">
+                            <span>Ready to Solve?</span>
+                        </div>
+                    </div>
+
+                    <div class="absolute right-2 hidden md:block">
+                        <div class="absolute bottom-10 md:bottom-[62px] right-10 md:right-[260px] lg:right-[370px] flex items-center justify-center text-black dark:text-white hover:text-red-600 dark:hover:text-red-600 hover:-rotate-6 hover:scale-110 border-2 border-black dark:border-white p-2 w-12 h-12">
+                            <a href="mailto:rkkarthikeyan2312@gmail.com">
+                                <i class="fa-regular fa-envelope fa-2x"></i>
+                            </a>
+                        </div>
+
+                        <div class="absolute bottom-2 md:right-[230px] lg:right-[340px] flex items-center justify-center text-black dark:text-white hover:text-red-600 dark:hover:text-red-600 hover:rotate-6 hover:scale-110 border-2 border-black dark:border-white p-2 w-12 h-12">
+                            <a href="https://github.com/karthikeyan-rk-02" target="_blank">
+                                <i class="fa-brands fa-github fa-2x"></i>
+                            </a>
+                        </div>
+
+                        <div class="absolute bottom-2 md:right-[285px] lg:right-[395px] flex items-center justify-center text-black dark:text-white hover:text-red-600 dark:hover:text-red-600 hover:-rotate-6 hover:scale-110 border-2 border-black dark:border-white p-2 w-12 h-12">
+                            <a href="https://www.linkedin.com/in/karthikeyanrk02/" target="_blank">
+                                <i class="fa-brands fa-linkedin-in fa-2x"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="custom-pointer absolute -bottom-3 md:right-28 lg:right-48 hiddden md:flex justify-center items-center group z-50" onclick="toggleMusic()">
+                        <div id="radioBeats" class="absolute top-2 flex space-x-1 opacity-0 transition-opacity duration-500 pointer-events-none">
+                            <div class="w-3 h-3 rounded-full bg-black dark:bg-white animate-bounce-high"></div>
+                            <div class="w-3 h-3 rounded-full bg-black dark:bg-white animate-bounce-high [animation-delay:0.1s]"></div>
+                            <div class="w-3 h-3 rounded-full bg-black dark:bg-white animate-bounce-high [animation-delay:0.2s]"></div>
+                        </div>
+                        
+                        <div id="radio" class="relative z-20 group-hover:scale-110 transition-all duration-500 ease-in-out">
+                            <img src="./assets/radio-light.png" alt="Radio Lightmode" class="w-32 lg:w-36 block dark:hidden">
+                            <img src="./assets/radio-dark.png" alt="Radio Lightmode" class="w-32 lg:w-36 hidden dark:block">
+                        </div>
+
+                        <div id="radioWaves" class="absolute inset-0 flex items-center justify-center -z-10 opacity-0 scale-125 blur-[1px] transition-opacity duration-500 animate-ping pointer-events-none">
+                            <div class="glow absolute w-16 h-16 border-[3px] border-red-600 rounded-full"></div>
+                            <div class="glow absolute w-[88px] h-[88px] border-[3px] border-red-600 rounded-full"></div>
+                        </div>
+
+                        <div class="absolute bottom-full mb-0 hidden group-hover:block w-max bg-gray-200 dark:bg-black text-black dark:text-white font-semibold font-elmsSans text-sm px-3 py-2 rounded-lg border-2 border-black dark:border-white shadow-md">
+                            <span id="tooltipText">Play Music</span>
+                        </div>
+
+                        <audio id="radioMusic" src="./assets/jersey-bgm.mp3" loop></audio>
+                    </div>
+
+                    <div class="absolute bottom-2 right-0 px-4 md:px-8 lg:px-20 custom-pointer flex items-center justify-center" onclick="toggleTheme()">
+                        <img src="./assets/lamp-light.png" alt="Lamp" class="w-16 md:w-20 block dark:hidden transition-all duration-500 ease-in-out z-50">
+                        <img src="./assets/lamp-red.png" alt="Lamp" class="w-16 md:w-20 hidden dark:block transition-all duration-500 ease-in-out z-50">
+                        
+                        <div class="lamp-glow bg-yellow-400 dark:bg-red-600 blur-lg absolute w-16 md:w-20 h-16 md:h-20 rounded-full z-0"></div>
+                    </div>
+                </div>
+
+                <div class="w-full z-50 bg-gray-200 dark:bg-gray-600 backdrop-blur-lg border-2 border-black dark:border-white rounded-full p-[6px] shadow-xl custom-pointer">
+                    
+            </div>
                 
-            </div>
-            
-            <div class="absolute top-12 flex justify-center items-center group">
-                <img src="./assets/book-shelf.png" alt="Book Shelf" class="w-48 md:w-64">
-                <div class="absolute right-full mr-4 hidden lg:group-hover:block w-max bg-gray-200 dark:bg-black text-black dark:text-white font-semibold font-elmsSans text-sm px-3 py-2 rounded-lg border-2 border-black dark:border-white shadow-md">
-                    <span>Ready to learn?</span>
+                <div class="absolute top-12 flex justify-center items-center group">
+                    <img src="./assets/book-shelf.png" alt="Book Shelf" class="w-48 md:w-64">
+                    <div class="absolute right-full mr-4 hidden lg:group-hover:block w-max bg-gray-200 dark:bg-black text-black dark:text-white font-semibold font-elmsSans text-sm px-3 py-2 rounded-lg border-2 border-black dark:border-white shadow-md">
+                        <span>Ready to learn?</span>
+                    </div>
                 </div>
+
+        </section>
+            
+        <p class="text-sm text-center block lg:hidden text-black dark:text-white font-semibold font-elmsSans animate-pulse relative top-32">Open in Desktop for a better experience</p>
+
+        <section class="pt-36" id="projects">
+
+            <div class="flex justify-between items-center py-4 px-6 bg-black dark:bg-white text-white dark:text-black text-center">
+                <img src="./assets/website-icon-dark.png" alt="Website-Icon" class="w-10 hidden md:block md:dark:hidden">
+                <img src="./assets/website-icon.png" alt="Website-Icon" class="w-10 hidden md:hidden md:dark:block">
+                <p class="font-semibold font-elmsSans text-lg md:text-xl capitalize">Explore My Projects</p>
+                <img src="./assets/website-icon-dark.png" alt="Website-Icon" class="w-10 hidden md:block md:dark:hidden">
+                <img src="./assets/website-icon.png" alt="Website-Icon" class="w-10 hidden md:hidden md:dark:block">
+            </div>
+
+            <div class="odd:bg-gray-200 even:bg-transparent odd:dark:bg-gray-800 even:dark:bg-transparent px-8 md:px-12 lg:px-24 flex flex-col items-center justify-center lg:grid grid-cols-2 py-12 gap-6">
+
+                <div class="flex flex-col col-span-1 gap-4">
+                    <div class="flex gap-2 justify-start items-center">
+                        <div class="w-4 h-4 bg-red-600 rounded-full"></div>
+                        <p class="text-black dark:text-white font-sue text-xl">May 6, 2026</p>
+                    </div>
+
+                    <h1 class="text-xl md:text-2xl text-black dark:text-white font-brand">Nike Bluey - Redesign</h1>
+                    <p class="text-black dark:text-white font-elmsSans">A <span class="font-bold bg-red-600 text-white p-1">legendary brand,</span> reimagined for a new generation. The ultimate crossover, completely redesign. Reimagined for a real life.</p>
+
+                    <div class="flex justify-start items-center gap-4">
+                        <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># HTML</span>
+                        <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># Tailwind</span>
+                        <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="col-span-1">
+                    <a href="https://nike-bluey.vercel.app/" target="_blank" class="custom-view-cursor flex flex-col gap-2 md:gap-4">
+                        <img src="./assets/projects-images/nike-bluey-img.PNG" alt="Nike-Bluey-Image" class="w-full h-full rounded-lg border-2 border-black dark:border-white hover:scale-110 transition-all duration-300 ease-in-out">
+                        <button class="block lg:hidden bg-black dark:bg-white text-white dark:text-black font-semibold w-full py-1 font-elmsSans text-lg rounded-lg">View Project</button>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="odd:bg-gray-200 even:bg-transparent odd:dark:bg-gray-800 even:dark:bg-transparent px-8 md:px-12 lg:px-24 flex flex-col items-center justify-center lg:grid grid-cols-2 py-12 gap-6">
+
+                <div class="flex flex-col col-span-1 gap-4">
+                    <div class="flex gap-2 justify-start items-center">
+                        <div class="w-4 h-4 bg-red-600 rounded-full"></div>
+                        <p class="text-black dark:text-white font-sue text-xl">March 31, 2026</p>
+                    </div>
+
+                    <h1 class="text-xl md:text-2xl text-black dark:text-white font-brand">Password Generator</h1>
+                    <p class="text-black dark:text-white font-elmsSans">Instant security, generated in a click. <span class="font-bold bg-red-600 text-white p-1">Unbreakable passwords</span> made simple and fast. Customize your length, toggle your characters, and create completely secure passwords instantly.</p>
+
+                    <div class="flex justify-start items-center gap-4">
+                        <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># HTML</span>
+                        <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># CSS</span>
+                        <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="col-span-1">
+                    <a href="https://passwordgenerator-18.netlify.app/" target="_blank" class="custom-view-cursor flex flex-col gap-2 md:gap-4">
+                        <img src="./assets/projects-images/password-generator-img.PNG" alt="Password-Generator-Image" class="rounded-lg border-2 border-black dark:border-white hover:scale-110 transition-all duration-300 ease-in-out">
+                        <button class="block lg:hidden bg-black dark:bg-white text-white dark:text-black font-semibold w-full py-1 font-elmsSans text-lg rounded-lg">View Project</button>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="odd:bg-gray-200 even:bg-transparent odd:dark:bg-gray-800 even:dark:bg-transparent px-8 md:px-12 lg:px-24 flex flex-col items-center justify-center lg:grid grid-cols-2 py-12 gap-6">
+
+                <div class="flex flex-col col-span-1 gap-4">
+                    <div class="flex gap-2 justify-start items-center">
+                        <div class="w-4 h-4 bg-red-600 rounded-full"></div>
+                        <p class="text-black dark:text-white font-sue text-xl">April 14, 2026</p>
+                    </div>
+
+                    <h1 class="text-xl md:text-2xl text-black dark:text-white font-brand">CutAway</h1>
+                    <p class="text-black dark:text-white font-elmsSans">Your background gone in a click. 100% <span class="font-bold bg-red-600 text-white p-1">FREE.</span> 100% automatic. Instant access. <span class="font-bold bg-red-600 text-white p-1">No login</span> required. Upload your image and let CutAway handle the rest-get clean, transparent cutouts in seconds. Just drag, drop and download your perfect cutout.</p>
+
+                    <div class="flex justify-start items-center gap-4">
+                        <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># HTML</span>
+                        <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># CSS</span>
+                        <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="col-span-1">
+                    <a href="https://cutaway18.netlify.app" target="_blank" class="custom-view-cursor flex flex-col gap-2 md:gap-4">
+                        <img src="./assets/projects-images/cutaway-img.PNG" alt="CutAway-Image" class="rounded-lg border-2 border-black dark:border-white hover:scale-110 transition-all duration-300 ease-in-out">
+                        <button class="block lg:hidden bg-black dark:bg-white text-white dark:text-black font-semibold w-full py-1 font-elmsSans text-lg rounded-lg">View Project</button>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="flex justify-center items-center">
+                <button class="px-4 py-2 bg-red-600 text-white hover:bg-red-700 transition-transform active:scale-95 active:translate-y-1 font-semibold font-elmsSans text-lg text-center rounded-full">View More Projects</button>
             </div>
 
         </section>
-        
-    <p class="text-sm text-center block lg:hidden text-black dark:text-white font-semibold font-elmsSans animate-pulse relative top-32">Open in Desktop for a better experience</p>
 
-    <section class="py-36">
+        <hr class="border-t-2 border-black dark:border-white my-12 mx-4 md:mx-12 lg:mx-20">
 
-        <div class="odd:bg-gray-200 even:bg-transparent odd:dark:bg-gray-800 even:dark:bg-transparent px-8 md:px-12 lg:px-24 flex flex-col items-center justify-center lg:grid grid-cols-2 py-12 gap-6">
+        <div class="flex flex-col justify-between items-center gap-8">
+            <div class="flex flex-col justify-center items-center">
+                <h3 class="text-2xl font-bold font-elsmSans text-black dark:text-white">Design. Code. Improve.</h3>
+                <p class="text-lg font-normal text-gray-600 dark:text-gray-400 italic">That's how I build websites that stand out.</p>
+            </div>
+            <div class="grid grid-cols-2 md:flex jutsify-center items-center gap-4">
+                <code class="px-2 py-1 bg-red-200 text-red-600">HTML</code>
+                <code class="px-2 py-1 bg-red-200 text-red-600">CSS</code>
+                <code class="px-2 py-1 bg-red-200 text-red-600">JavaScript</code>
+                <code class="px-2 py-1 bg-red-200 text-red-600">React</code>
+                <code class="px-2 py-1 bg-red-200 text-red-600">Responsive Design</code>
+            </div>
+        </div>
 
-            <div class="flex flex-col col-span-1 gap-4">
-                <div class="flex gap-2 justify-start items-center">
-                    <div class="w-4 h-4 bg-red-600 rounded-full"></div>
-                    <p class="text-black dark:text-white font-sue text-xl">May 6, 2026</p>
+        <hr class="border-t-2 border-black dark:border-white my-12 mx-4 md:mx-12 lg:mx-20">
+
+        <footer class="px-20 flex justify-center md:justify-between items-center md:items-start" id="contactme">
+            <div class="flex flex-col md:flex-row justify-start items-center gap-4">
+                <img src="./assets/noctra.png" alt="Noctra" class="w-14 h-14">
+                
+                <div class="flex flex-col justify-start items-start">
+                    <h3 class="text-black dark:text-white font-sue text-5xl pb-2">Wanna connect <span class="text-red-600">???</span></h3>
+                    <div class="flex justify-center items-center gap-2 text-center">
+                        <p class="text-black dark:text-white font-normal font-elmsSans text-lg"><a href="tel:+91 9874563210">+91 98XXXXXXXX</a></p>
+                        <p class="hidden md:block text-black dark:text-white font-normal font-elmsSans text-lg">|</p>
+                        <p class="hidden md:block text-black dark:text-white hover:text-red-600 dark:hover:text-red-600 font-normal font-elmsSans text-lg underline decoration-dotted underline-offset-8"><a href="#">Resume</a></p>
+                    </div>
+                    <p class="text-black dark:text-white hover:text-red-600 dark:hover:text-red-600 font-normal font-elmsSans text-lg underline decoration-dotted underline-offset-8"><a href="mailto:rkkarthikeyan2312@gmail.com">rkkarthikeyan2312@gmail.com</a></p>
                 </div>
 
-                <h1 class="text-xl md:text-2xl text-black dark:text-white font-brand">Nike Bluey - Redesign</h1>
-                <p class="text-black dark:text-white font-elmsSans">A <span class="font-bold bg-red-600 text-white p-1">legendary brand,</span> reimagined for a new generation. The ultimate crossover, completely redesign. Reimagined for a real life.</p>
-
-                <div class="flex justify-start items-center gap-4">
-                    <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># HTML</span>
-                    <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># Tailwind</span>
-                    <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># JavaScript</span>
-                </div>
+                <button class="block md:hidden bg-black dark:bg-white text-white dark:text-black font-semibold w-full p-2 font-elmsSans text-md rounded-lg">Resume</button>
             </div>
 
-            <div class="col-span-1">
-                <a href="https://nike-bluey.vercel.app/" target="_blank" class="custom-view-cursor flex flex-col gap-2 md:gap-4">
-                    <img src="./assets/projects-images/nike-bluey-img.PNG" alt="Nike-Bluey-Image" class="w-full h-full rounded-lg border-2 border-black dark:border-white hover:scale-110 transition-all duration-300 ease-in-out">
-                    <button class="block lg:hidden bg-black dark:bg-white text-white dark:text-black font-semibold w-full py-1 font-elmsSans text-lg rounded-lg">View Project</button>
+            <div class="hidden md:flex justify-end items-center gap-4">
+                <a href="https://github.com/karthikeyan-rk-02" target="_blank" class="text-black dark:text-white hover:text-red-600 dark:hover:text-red-600">
+                    <i class="fa-brands fa-github fa-2x"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/karthikeyanrk02/" target="_blank" class="text-black dark:text-white hover:text-red-600 dark:hover:text-red-600">
+                    <i class="fa-brands fa-linkedin fa-2x"></i>
                 </a>
             </div>
 
-        </div>
+        </footer>
 
-        <div class="odd:bg-gray-200 even:bg-transparent odd:dark:bg-gray-800 even:dark:bg-transparent px-8 md:px-12 lg:px-24 flex flex-col items-center justify-center lg:grid grid-cols-2 py-12 gap-6">
+        <footer class="mt-8 flex justify-between items-center py-4 px-4 md:px-6 bg-black dark:bg-white text-white dark:text-black text-center">
+            <img src="./assets/website-icon-dark.png" alt="Website-Icon" class="w-8 md:w-10 block dark:hidden">
+            <img src="./assets/website-icon.png" alt="Website-Icon" class="w-8 md:w-10 hidden dark:block">
+            <p class="font-semibold font-elmsSans text-lg md:text-xl capitalize">Built with simplicity in mind.</p>
+            <img src="./assets/website-icon-dark.png" alt="Website-Icon" class="w-8 md:w-10 block dark:hidden">
+            <img src="./assets/website-icon.png" alt="Website-Icon" class="w-8 md:w-10 hidden dark:block">
+        </footer>
 
-            <div class="flex flex-col col-span-1 gap-4">
-                <div class="flex gap-2 justify-start items-center">
-                    <div class="w-4 h-4 bg-red-600 rounded-full"></div>
-                    <p class="text-black dark:text-white font-sue text-xl">March 31, 2026</p>
-                </div>
-
-                <h1 class="text-xl md:text-2xl text-black dark:text-white font-brand">Password Generator</h1>
-                <p class="text-black dark:text-white font-elmsSans">Instant security, generated in a click. <span class="font-bold bg-red-600 text-white p-1">Unbreakable passwords</span> made simple and fast. Customize your length, toggle your characters, and create completely secure passwords instantly.</p>
-
-                <div class="flex justify-start items-center gap-4">
-                    <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># HTML</span>
-                    <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># CSS</span>
-                    <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># JavaScript</span>
-                </div>
-            </div>
-
-            <div class="col-span-1">
-                <a href="https://passwordgenerator-18.netlify.app/" target="_blank" class="custom-view-cursor flex flex-col gap-2 md:gap-4">
-                    <img src="./assets/projects-images/password-generator-img.PNG" alt="Password-Generator-Image" class="rounded-lg border-2 border-black dark:border-white hover:scale-110 transition-all duration-300 ease-in-out">
-                    <button class="block lg:hidden bg-black dark:bg-white text-white dark:text-black font-semibold w-full py-1 font-elmsSans text-lg rounded-lg">View Project</button>
-                </a>
-            </div>
-
-        </div>
-
-        <div class="odd:bg-gray-200 even:bg-transparent odd:dark:bg-gray-800 even:dark:bg-transparent px-8 md:px-12 lg:px-24 flex flex-col items-center justify-center lg:grid grid-cols-2 py-12 gap-6">
-
-            <div class="flex flex-col col-span-1 gap-4">
-                <div class="flex gap-2 justify-start items-center">
-                    <div class="w-4 h-4 bg-red-600 rounded-full"></div>
-                    <p class="text-black dark:text-white font-sue text-xl">April 14, 2026</p>
-                </div>
-
-                <h1 class="text-xl md:text-2xl text-black dark:text-white font-brand">CutAway</h1>
-                <p class="text-black dark:text-white font-elmsSans">Your background gone in a click. 100% <span class="font-bold bg-red-600 text-white p-1">FREE.</span> 100% automatic. Instant access. <span class="font-bold bg-red-600 text-white p-1">No login</span> required. Upload your image and let CutAway handle the rest-get clean, transparent cutouts in seconds. Just drag, drop and download your perfect cutout.</p>
-
-                <div class="flex justify-start items-center gap-4">
-                    <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># HTML</span>
-                    <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># CSS</span>
-                    <span class="text-black dark:text-white font-semibold font-elmsSans text-sm lg:text-lg"># JavaScript</span>
-                </div>
-            </div>
-
-            <div class="col-span-1">
-                <a href="https://cutaway18.netlify.app" target="_blank" class="custom-view-cursor flex flex-col gap-2 md:gap-4">
-                    <img src="./assets/projects-images/cutaway-img.PNG" alt="CutAway-Image" class="rounded-lg border-2 border-black dark:border-white hover:scale-110 transition-all duration-300 ease-in-out">
-                    <button class="block lg:hidden bg-black dark:bg-white text-white dark:text-black font-semibold w-full py-1 font-elmsSans text-lg rounded-lg">View Project</button>
-                </a>
-            </div>
-
-        </div>
-
-    </section>    
-
-    <hr class="border-t-2 border-black dark:border-white my-12 mx-4 md:mx-12 lg:mx-20">
-
-    <footer class="px-20 flex justify-center md:justify-between items-center md:items-start">
-        <div class="flex flex-col md:flex-row justify-start items-center gap-4">
-            <img src="./assets/noctra.png" alt="Noctra" class="w-14 h-14">
-            
-            <div class="flex flex-col justify-start items-start">
-                <h3 class="text-black dark:text-white font-sue text-5xl pb-2">Wanna connect <span class="text-red-600">???</span></h3>
-                <div class="flex justify-center items-center gap-2 text-center">
-                    <p class="text-black dark:text-white font-normal font-elmsSans text-lg"><a href="tel:+91 9874563210">+91 9874563210</a></p>
-                    <p class="hidden md:block text-black dark:text-white font-normal font-elmsSans text-lg">|</p>
-                    <p class="hidden md:block text-black dark:text-white hover:text-red-600 dark:hover:text-red-600 font-normal font-elmsSans text-lg underline decoration-dotted underline-offset-8"><a href="#">Resume</a></p>
-                </div>
-                <p class="text-black dark:text-white hover:text-red-600 dark:hover:text-red-600 font-normal font-elmsSans text-lg underline decoration-dotted underline-offset-8"><a href="mailto:rkkarthikeyan2312@gmail.com">rkkarthikeyan2312@gmail.com</a></p>
-            </div>
-
-            <button class="block md:hidden bg-black dark:bg-white text-white dark:text-black font-semibold w-full p-2 font-elmsSans text-md rounded-lg">Resume</button>
-        </div>
-
-        <div class="hidden md:flex justify-end items-center gap-4">
-            <a href="https://github.com/karthikeyan-rk-02" target="_blank" class="text-black dark:text-white hover:text-red-600 dark:hover:text-red-600">
-                <i class="fa-brands fa-github fa-2x"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/karthikeyanrk02/" target="_blank" class="text-black dark:text-white hover:text-red-600 dark:hover:text-red-600">
-                <i class="fa-brands fa-linkedin fa-2x"></i>
-            </a>
-        </div>
-    </footer>
-
-    <div class="hidden absolute bottom-6 right-6 animate-spin select-none">
-        <img src="./assets/ouroboros.png" alt="Ouroboros" class="w-[88px]">
-    </div>
+    </section>
 
 </body>
 <script src="./assets/script.js"></script>
