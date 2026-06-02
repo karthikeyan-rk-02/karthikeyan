@@ -21,6 +21,9 @@
 </head>
 <body class="bg-white dark:bg-black [background-image:radial-gradient(rgba(0,0,0,0.2)_2px,transparent_1px)] dark:[background-image:radial-gradient(rgba(255,255,255,0.2)_2px,transparent_1px)] [background-size:40px_40px] [background-position:center] selection:bg-red-600 selection:text-white">
 
+    <div class="cursor-glow hidden lg:block fixed top-0 left-0 z-[9998] pointer-events-none w-[500px] h-[500px]"></div>
+    <div class="cursor-ring hidden lg:block fixed top-0 left-0 z-[9999] pointer-events-none w-10 h-10 rounded-full border-4 border-red-600 shadow-[0_0_15px_rgba(255,0,0,0.7)] dark:shadow-[0_0_15px_rgb(255,0,0)]"></div>
+
     <section id="home">
 
         <div id="progressBar" class="fixed bottom-0 left-0 h-2 w-0 z-[60] bg-gradient-to-r from-red-400 via-red-500 to-red-600 transition-all duration-150"></div>
@@ -73,7 +76,7 @@
 
                 <div class="order-2 md:order-1 text-black dark:text-white flex flex-col justify-start items-start space-y-2 select-none">
                     <p class="font-elmsSans font-semibold text-xl">Hi, I'm</p>
-                    <h3 class="typewriter text-3xl md:text-4xl dark:drop-shadow-[0_0_8px_rgba(255,255,255,0.8)] hover:drop-shadow-none dark:hover:drop-shadow-none hover:text-red-600 font-brand ">Karthikeyan</h3>
+                    <h3 id="name" class="text-3xl md:text-4xl dark:drop-shadow-[0_0_8px_rgba(255,255,255,0.8)] hover:drop-shadow-none dark:hover:drop-shadow-none hover:text-red-600 font-brand"></h3>
                     <span class="text-md uppercase font-bold text-gray-500">Frontend Developer | Building clean, real world websites</span>
                     <div class="flex items-center gap-2">
                         <button class="py-2 px-3 rounded-lg bg-red-600 text-white font-bold font-elmsSans"><a href="#projects" class="no-url-link">Explore Projects</a></button>

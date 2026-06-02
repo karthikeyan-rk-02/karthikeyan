@@ -163,3 +163,47 @@ function playMusic() {
 if('scrollRestoration' in history) {
   history.scrollRestoration = 'manual';
 }
+
+// Typewriting effect
+
+const text = "Karthikeyan";
+let index = 0;
+const typingSpeed = 500; // typing Speed (ms)
+
+function typewriter() {
+  if (index < text.length) {
+    document.querySelector('#name').innerHTML += text.charAt(index);
+    index++;
+    setTimeout(typewriter, typingSpeed);
+  }
+}
+
+setTimeout(typewriter, 1000);
+
+// Cursor Ring 
+
+const ring = document.querySelector(".cursor-ring");
+const glow = document.querySelector(".cursor-glow");
+
+let mouseX = 0, mouseY = 0;
+let posX = 0, posY = 0;
+
+document.addEventListener("mousemove", (e) => {
+  mouseX = e.clientX;
+  mouseY = e.clientY;
+});
+
+function animate() {
+  posX += (mouseX - posX) * 0.15;
+  posY += (mouseY - posY) * 0.15;
+
+  ring.style.left = posX + "px";
+  ring.style.top = posY + "px";
+
+  glow.style.left = posX + "px";
+  glow.style.top = posY + "px";
+
+  requestAnimationFrame(animate);
+}
+
+animate();

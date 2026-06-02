@@ -3,14 +3,25 @@
 }
 
 body {
-    animation: fadeInBg 2.4s ease forwards;
     opacity: 0;
+    animation: fadeInBg 2.4s ease forwards;
 }
 
 @keyframes fadeInBg {
     to {
         opacity: 1;
     }
+}
+
+.cursor-ring {
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.7);
+}
+
+.cursor-glow {
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, rgba(255, 0, 0, 0.25) 0%, transparent 70%);
+    filter: blur(20px);
 }
 
 .custom-cursor, a {
@@ -158,20 +169,17 @@ body {
     transform: rotateY(180deg);
 }
 
-.typewriter {
-    display: inline-block;
-    position: relative;
-    width: 100%;
-    white-space: nowrap;
-    overflow: hidden;
-    animation: typing 2s steps(12) forwards;
+#name::after {
+    content: '|';
+    animation: blink 1s infinite;
 }
 
-@keyframes typing {
-    from {
-        width: 0;
+@keyframes blink {
+    0%, 50%, 75% {
+        opacity: 1;
     }
-    to {
-        width: 100%;
+
+    25%, 100% {
+        opacity: 0;
     }
 }
